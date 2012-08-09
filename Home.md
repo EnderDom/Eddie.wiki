@@ -1,7 +1,7 @@
 Welcome to the Eddie wiki!
 
 # Introduction
-Eddie is my (@author Dominic Wood) personal toolkit for manipulating biological data. I started using git as part of the natural progression of moving from hobbyist script writer to actual programmer (not really there yet)
+Eddie is my (@author Dominic Wood) personal toolkit for manipulating biological data
 
 # Overview
 If you are reading this then I have made this package public, probably as part of my thesis.
