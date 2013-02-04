@@ -1,6 +1,7 @@
 Following is a List of Examples for using Eddie
 
 **Note: All task will output help by using the -opts tag, the -h tag will output the main help**
+
 _java -jar Eddie.jar -task somegenerictask -opts_
 
 ### Running UniVec
