@@ -4,6 +4,7 @@ Following is a List of Examples for using Eddie
 _java -jar Eddie.jar -task somegenerictask -opts_
 
 ### Running UniVec
+Univec uses blastn which is an external application. The blast suite will need to be installed and the binary directory pointed to in eddie.properties.
 
 _java -jar Eddie.jar -task univec -i /home/dominic/PhD_Data/digest_original/durham_cDNA.fasta
  -q /home/dominic/PhD_Data/digest_original/durham_cDNA.qual -o /home/dominic/Desktop/_
