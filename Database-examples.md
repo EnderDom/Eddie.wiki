@@ -11,7 +11,7 @@ This will even try to upload but if you haven't already made a database then it 
 
 _java -jar Eddie.jar -task sqluploader -u -i /home/dominic/PhD_Data/digest_trimmed/durham_cDNA_trimmed.fasta_
 
-**This will take a long time. On my desktop, is around 25,000 reads an hour, on the university server it was about 250,000 an hour, plan accordingly.**
+**This will take a long time. On my desktop, is around 50,000 reads an hour, on the university server it was about 250,000 an hour, plan accordingly.**
 
 ### Adding a Run to the database:
 
