@@ -1,5 +1,12 @@
 Following is a List of Examples for using Eddie
 
+### Creating the BioSQL database
+This is supposed to be relatively straight forward, but i've not tested what happens if you already have a partial database, probably best to start from scratch and then copy data over.
+
+_java -jar Eddie.jar -task sqladmin -setup_
+
+This will even try to upload but if you haven't already made a database then it will try and create one. Note this database is set in eddie.properties, default is biosql_eddie... I think...
+
 ### Uploading a fasta file of sequence reads to the database:
 
 _java -jar Eddie.jar -task sqluploader -u -i /home/dominic/PhD_Data/digest_trimmed/durham_cDNA_trimmed.fasta_
