@@ -9,7 +9,7 @@ Univec uses blastn which is an external application. The blast suite will need t
 _java -jar Eddie.jar -task univec -i /home/dominic/PhD_Data/digest_original/durham_cDNA.fasta
  -q /home/dominic/PhD_Data/digest_original/durham_cDNA.qual -o /home/dominic/Desktop/_
 
-### Alternatively, if you already the xml file
+### Alternatively, if you already have the xml file
 
 _java -jar Eddie.jar -task univec -i /home/dominic/PhD_Data/digest_original/durham_cDNA.fasta 
 -q /home/dominic/PhD_Data/digest_original/durham_cDNA.qual -o /home/dominic/Desktop/ -x /home/dominic/Desktop/durham_cDNA0.xml_
