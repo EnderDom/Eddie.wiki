@@ -1,5 +1,3 @@
-Welcome to the Eddie wiki!
-
 # Introduction
 Eddie is my (@author Dominic Wood) personal toolkit for manipulating biological data
 
